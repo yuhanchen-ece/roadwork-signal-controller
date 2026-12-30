@@ -67,6 +67,4 @@ When reset is high at a rising clock edge, the state is reset to clearance with 
 
 After reset goes low and stays low, A_GO starts on the CLEAR_CYCLES-th rising clock edge that samples reset low. With CLEAR_CYCLES = 2, this is the second rising clock edge.
 
-If the current state is unused, both sides show STOP.
-
-In this case, the logic will set the state to ALL_STOP_TO_A and the count to 0 at the next rising clock edge.
+If the controller enters an unused state, both sides show STOP. The controller stays in that state until it is reset.
